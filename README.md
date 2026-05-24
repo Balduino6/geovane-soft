@@ -1,0 +1,2 @@
+# geovane-soft
+SISTEMA DE GESTÃO ESCOLAR
